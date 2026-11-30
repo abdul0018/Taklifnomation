@@ -155,8 +155,8 @@ const RowView: React.FC<{row: Row; i: number; next?: Row}> = ({row, i, next}) =>
     <div style={{display: 'flex', gap: 10, opacity: Math.min(1, inP * 1.4), transformOrigin: '50% 50%',
       transform: ENTER === 'left' ? `translateX(${(1 - inP) * -520}px) rotate(${(1 - inP) * -5}deg)` : `translateY(${(1 - inP) * 60 - lift * 6}px) scale(${1 + 0.03 * lift})`}}>
       <Cell w={C1} glow={act}>
-        <div style={{width: 92, height: 92, marginLeft: 16, transform: `rotate(${wob}deg) scale(${1 + 0.12 * act})`}}>{Skill ? <Skill /> : null}</div>
-        <div style={{marginLeft: 18, fontFamily: FONT, fontWeight: 800, fontSize: 50, color: INK, letterSpacing: '-0.01em'}}>{row.label}</div>
+        {Skill ? <div style={{width: 92, height: 92, marginLeft: 16, transform: `rotate(${wob}deg) scale(${1 + 0.12 * act})`}}><Skill /></div> : null}
+        <div style={{marginLeft: Skill ? 18 : 34, fontFamily: FONT, fontWeight: 800, fontSize: 50, color: INK, letterSpacing: '-0.01em'}}>{row.label}</div>
       </Cell>
       <Cell w={C2} style={{justifyContent: 'center'}}>
         <div style={{padding: '8px 22px', borderRadius: 999, background: act > 0.05 ? `linear-gradient(180deg, #43C566, ${GREEN})` : '#BFE6C6',

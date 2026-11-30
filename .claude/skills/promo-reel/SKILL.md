@@ -423,6 +423,10 @@ Examples: `examples/ielts-ladder.props.json` (original icons, music + SFX) and `
   - Give every resource a `caption`.
   - Example: `examples/ielts-table-cork-theme.props.json` (`scale 0.9`, `top 1075`, title "IELTS 8+ resurslar"). SFX: click per row, pop + correct per logo.
 
+- **Band-ladder table** ("IELTS besh — Duolingo, olti — IELTS Liz, yetti — Engnovate, sakkiz — Goprep.gg"): the regular mint table with `skill: "none"` (no icon; the label shifts left), label "IELTS band", and `badge` 5.0 / 6.0 / 7.0 / 8.0.
+  - Used for walking takes with no gestures. Whisper hears the numbers as "Besh / Alter / Yeta / Akkas" and IELTS Liz as "Lease".
+  - Example: `examples/ielts-table-band-ladder.props.json`.
+
 ## 14. Style J: YOMON / YAXSHI / AJOYIB tiers (`TiersReel`)
 
 Reference: the "Fikrlash / Qidirish / Kod yozish…" app-tier reel.

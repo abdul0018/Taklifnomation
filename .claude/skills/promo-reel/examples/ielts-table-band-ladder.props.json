@@ -1,0 +1,60 @@
+{
+ "video": "video.mp4",
+ "clean": true,
+ "highlight": false,
+ "enter": "left",
+ "scale": 0.91,
+ "top": 1080,
+ "end": 8.73,
+ "rows": [
+  {
+   "skill": "none",
+   "label": "IELTS band",
+   "badge": "5.0",
+   "at": 0.05,
+   "resource": {
+    "at": 0.8,
+    "img": "logos/duolingo.png",
+    "imgH": 62,
+    "caption": "Duolingo"
+   }
+  },
+  {
+   "skill": "none",
+   "label": "IELTS band",
+   "badge": "6.0",
+   "at": 1.5,
+   "resource": {
+    "at": 3.36,
+    "img": "logos/liz_full.png",
+    "imgH": 62,
+    "caption": "IELTS Liz"
+   }
+  },
+  {
+   "skill": "none",
+   "label": "IELTS band",
+   "badge": "7.0",
+   "at": 3.62,
+   "resource": {
+    "at": 5.0,
+    "img": "logos/engnovate_hd.png",
+    "imgH": 60,
+    "caption": "Engnovate"
+   }
+  },
+  {
+   "skill": "none",
+   "label": "IELTS band",
+   "badge": "8.0",
+   "at": 5.76,
+   "resource": {
+    "at": 7.3,
+    "img": "logos/goprep.svg",
+    "imgH": 50,
+    "text": "Goprep.gg",
+    "textSize": 31
+   }
+  }
+ ]
+}
