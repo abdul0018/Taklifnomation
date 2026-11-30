@@ -13,6 +13,7 @@ import {TiersReel, TiersProps, tiersDuration} from './Tiers';
 import {PaperTiersReel, PaperTiersProps, paperTiersDuration} from './PaperTiers';
 import {CorkTiersReel, CorkTiersProps, corkTiersDuration} from './CorkTiers';
 import {AngryBoardReel, AngryBoardProps, angryBoardDuration} from './AngryBoard';
+import {LevelBoardReel, LevelBoardProps, levelBoardDuration} from './LevelBoard';
 import {CaptionsReel, CaptionsProps, captionsDuration} from './Captions';
 import {PhoneMockReel, PhoneMockProps, phoneMockDuration} from './PhoneMock';
 import {InvitationReel, InvitationProps, invitationDuration} from './Invitation';
@@ -159,6 +160,16 @@ export const RemotionRoot: React.FC = () => (
       durationInFrames={530}
       defaultProps={{video: '', topics: [], end: 10} as CorkTiersProps}
       calculateMetadata={({props}: {props: CorkTiersProps}) => ({durationInFrames: corkTiersDuration(props, FPS)})}
+    />
+    <Composition
+      id="LevelBoardReel"
+      component={LevelBoardReel}
+      width={1080}
+      height={1920}
+      fps={FPS}
+      durationInFrames={530}
+      defaultProps={{video: '', levels: [], end: 10} as LevelBoardProps}
+      calculateMetadata={({props}: {props: LevelBoardProps}) => ({durationInFrames: levelBoardDuration(props, FPS)})}
     />
     <Composition
       id="AngryBoardReel"
