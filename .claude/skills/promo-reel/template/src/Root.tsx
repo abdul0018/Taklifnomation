@@ -14,6 +14,7 @@ import {PaperTiersReel, PaperTiersProps, paperTiersDuration} from './PaperTiers'
 import {CorkTiersReel, CorkTiersProps, corkTiersDuration} from './CorkTiers';
 import {AngryBoardReel, AngryBoardProps, angryBoardDuration} from './AngryBoard';
 import {LevelBoardReel, LevelBoardProps, levelBoardDuration} from './LevelBoard';
+import {AppRevealReel, AppRevealProps, appRevealDuration} from './AppReveal';
 import {CaptionsReel, CaptionsProps, captionsDuration} from './Captions';
 import {PhoneMockReel, PhoneMockProps, phoneMockDuration} from './PhoneMock';
 import {InvitationReel, InvitationProps, invitationDuration} from './Invitation';
@@ -170,6 +171,16 @@ export const RemotionRoot: React.FC = () => (
       durationInFrames={530}
       defaultProps={{video: '', levels: [], end: 10} as LevelBoardProps}
       calculateMetadata={({props}: {props: LevelBoardProps}) => ({durationInFrames: levelBoardDuration(props, FPS)})}
+    />
+    <Composition
+      id="AppRevealReel"
+      component={AppRevealReel}
+      width={1080}
+      height={1920}
+      fps={FPS}
+      durationInFrames={530}
+      defaultProps={{video: '', clipEnd: 3, hook: {lines: [], y: 1200}, apps: [], end: 10} as AppRevealProps}
+      calculateMetadata={({props}: {props: AppRevealProps}) => ({durationInFrames: appRevealDuration(props, FPS)})}
     />
     <Composition
       id="AngryBoardReel"
