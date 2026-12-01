@@ -873,3 +873,7 @@ Reference: "Hazillashyabsanmi 😅🤔 3 oyda A1 dan C1 ga chiqib bo'lmaydi". It
   - Keep audio out of the props for the overlay render (missing public files break the render). Mux the mix with ffmpeg.
   - Tell the user they can swap in a trending sound inside Instagram/TikTok.
 - Example: `examples/app-reveal-goprep.props.json`.
+- **When the user explicitly asks for the reference's own music:** extract it (`-vn` → wav), delay it by (user clip end − reference clip end), and time the app beats to the reference's logo changes plus that delay (here 3.9 / 6.3 / 8.8 / 10.8 s, end 13.0).
+  - Keep the SFX light under it: whoosh −16, pop −15, click −12.
+  - Mention once that the platform may mute or claim a copyrighted track, and that adding the same sound in-app avoids it.
+  - App swap used: Quizlet (App Store icon, `logos/quizlet.png`) instead of Ororo TV.

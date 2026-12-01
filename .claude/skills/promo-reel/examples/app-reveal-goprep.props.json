@@ -1,7 +1,7 @@
 {
  "video": "video.mp4",
  "clipEnd": 3.85,
- "end": 15.9,
+ "end": 13.01,
  "hook": {
   "lines": [
    "HAZILLASHYABSANMI",
@@ -19,14 +19,14 @@
    "name": "LANGEEK",
    "desc": "bu ingliz tilini o‘rganish uchun interaktiv platforma bo‘lib, lug‘at boyligini oshirish va grammatikani mustahkamlashga yordam beradi",
    "logo": "logos/langeek.png",
-   "at": 4.0,
+   "at": 3.9,
    "react": "emoji/1f480.svg"
   },
   {
    "name": "GOPREP.GG",
    "desc": "IELTS Writing inshongizni AI rasmiy band deskriptorlar asosida tekshiradi va har bir xatoni tushuntirib beradi",
    "logo": "logos/goprep.svg",
-   "at": 7.0,
+   "at": 6.3,
    "react": "emoji/1f92f.svg",
    "bg": "#FFFFFF"
   },
@@ -34,15 +34,15 @@
    "name": "PREPPY AI (GOPREP.GG)",
    "desc": "Speaking mock testni sun’iy intellekt bilan topshirasiz – talaffuz va javoblaringizga aniq ball va maslahat beradi",
    "logo": "logos/preppy_angry.png",
-   "at": 10.0,
+   "at": 8.8,
    "react": "emoji/1f480.svg",
    "bg": "#FFFFFF"
   },
   {
-   "name": "ORORO TV",
-   "desc": "ingliz tilini film va seriallar orqali o‘rganish uchun platforma bo‘lib, ikki tilli subtitrlar, ichki lug‘at va tarjima funksiyalari bor",
-   "logo": "logos/ororo.png",
-   "at": 13.0,
+   "name": "QUIZLET",
+   "desc": "so‘zlarni flashcard va o‘yinlar orqali tez yodlash uchun platforma bo‘lib, IELTS lug‘atini takrorlashga juda qulay",
+   "logo": "logos/quizlet.png",
+   "at": 10.8,
    "react": "emoji/1f92f.svg"
   }
  ]
