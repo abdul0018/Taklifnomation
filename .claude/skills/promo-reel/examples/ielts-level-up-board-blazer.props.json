@@ -1,0 +1,48 @@
+{
+ "video": "video.mp4",
+ "title": "IELTS LEVEL UP",
+ "top": 1010,
+ "end": 7.56,
+ "levels": [
+  {
+   "score": "5.0",
+   "at": 0.55,
+   "color": "#FF5A36",
+   "resource": {
+    "at": 0.95,
+    "img": "logos/duolingo.png",
+    "name": "Duolingo"
+   }
+  },
+  {
+   "score": "6.0",
+   "at": 2.3,
+   "color": "#FF9F0A",
+   "resource": {
+    "at": 3.3,
+    "img": "logos/liz_full.png",
+    "name": "IELTS Liz"
+   }
+  },
+  {
+   "score": "7.0",
+   "at": 4.15,
+   "color": "#30B650",
+   "resource": {
+    "at": 4.6,
+    "img": "logos/engnovate_hd.png",
+    "name": "Engnovate"
+   }
+  },
+  {
+   "score": "8.0",
+   "at": 5.95,
+   "color": "#F2B200",
+   "resource": {
+    "at": 6.5,
+    "img": "logos/goprep.svg",
+    "name": "Goprep.gg"
+   }
+  }
+ ]
+}
