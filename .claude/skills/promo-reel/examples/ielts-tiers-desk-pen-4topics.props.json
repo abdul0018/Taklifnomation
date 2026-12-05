@@ -3,9 +3,9 @@
  "clean": true,
  "mirror": true,
  "row": {
-  "y": 30,
-  "raise": 24,
-  "scale": 0.88
+  "y": 170,
+  "raise": 30,
+  "scale": 1.0
  },
  "pillY": 1300,
  "end": 15.74,
@@ -130,5 +130,5 @@
    ]
   }
  ],
- "logoSize": 150
+ "logoSize": 160
 }

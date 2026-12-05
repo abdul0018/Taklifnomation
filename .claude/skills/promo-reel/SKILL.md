@@ -508,7 +508,7 @@ Reference: the "Fikrlash / Qidirish / Kod yozish…" app-tier reel.
   - Then render stills just before and just after each reveal and check the pen is already in place.
   - In this user's pen takes the three poses are: pen at the right side or chin (YOMON) → raised beside the left ear (YAXSHI) → raised higher on the left (AJOYIB).
   - Set topic `start` from the spoken topic word, not the cut, so a late AJOYIB isn't cut off by the next topic.
-- **Bigger logos (user: "very small"):** use `row {y: 30, raise: 24, scale: 0.88}` + `logoSize: 150` (logo ≈ 132 px on screen, against 79 px with scale 0.64 / 124). The side cards end at y≈290, above the hair at y≈365 in the wide shots.
+- **Card row placement (latest user rule, 2026-12-05):** not at the very top (the app UI covers it) and big. Use `row {y: 170, raise: 30, scale: 1.0}` + `logoSize: 160`; in a desk take the cards end at y≈480, just above the hair. Superseded: `row {y: 30, raise: 24, scale: 0.88}` + `logoSize: 150` (logo ≈ 132 px on screen, against 79 px with scale 0.64 / 124). The side cards end at y≈290, above the hair at y≈365 in the wide shots.
 - **Pen-in-hand takes (Writing version):** the speaker may not point left, centre and right at all. Here a pen sat at chest height (YOMON), was raised beside the head (YAXSHI), then raised high (AJOYIB). Read the rising pose from a full-frame 10 fps strip; a chest crop misses it. Use the later of the pose and the tier word.
 - For this user's topics, "IELTS Writing ✍️" uses ChatGPT, then Engnovate (the 512 px rebuild of its official favicon), then Goprep.gg.
 - When measuring PSNR, crop a region with no graphics. The topic pill covers y≈1270–1400, so use y≥1500.
