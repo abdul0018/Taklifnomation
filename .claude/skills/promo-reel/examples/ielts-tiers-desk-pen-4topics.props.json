@@ -50,16 +50,14 @@
    ],
    "logos": [
     {
-     "name": "Instagram",
-     "kind": "mask",
-     "file": "logos/instagram.svg",
-     "gradient": "linear-gradient(45deg,#FEDA75,#FA7E1E 30%,#D62976 60%,#962FBF 80%,#4F5BD5)"
+     "name": "Netflix",
+     "kind": "img",
+     "file": "logos/netflix.png"
     },
     {
-     "name": "YouTube",
+     "name": "BBC Podcast",
      "kind": "img",
-     "file": "logos/youtube.svg",
-     "radius": 0
+     "file": "logos/bbc_sounds.png"
     },
     {
      "name": "Goprep.gg",

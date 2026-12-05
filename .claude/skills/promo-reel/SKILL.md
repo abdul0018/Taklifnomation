@@ -877,3 +877,4 @@ Reference: "Hazillashyabsanmi 😅🤔 3 oyda A1 dan C1 ga chiqib bo'lmaydi". It
   - Keep the SFX light under it: whoosh −16, pop −15, click −12.
   - Mention once that the platform may mute or claim a copyrighted track, and that adding the same sound in-app avoids it.
   - App swap used: Quizlet (App Store icon, `logos/quizlet.png`) instead of Ororo TV.
+- **Listening tier picks (user update, 2026-12-05):** YOMON Netflix (`logos/netflix.png`, App Store icon cropped inside its border), YAXSHI "BBC Podcast" (`logos/bbc_sounds.png`, the official BBC Sounds Play icon), AJOYIB Goprep.gg. Use these instead of Instagram / YouTube for IELTS Listening from now on.
