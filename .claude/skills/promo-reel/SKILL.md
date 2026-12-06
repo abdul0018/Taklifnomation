@@ -890,3 +890,9 @@ For restyling the user's own handmade list edits ("IELTSdan 8 olish va Boy bo'li
 - **SFX (light):** a whoosh in, a click + soft pop per item, a sparkle on the last. The voice stays at full level.
 - Keep the user's item wording. Shorten only line-wrapped tails ("Bomdoddan keyin dars"). Use Goprep / Preppy / IELTS Runner icons on the platform items.
 - Example: `examples/aesthetic-list-restyle.props.json`.
+- **"Only change the font and icons" (user correction, 2026-12-06):** when the user asks to restyle their own list edit, keep their layout, timing and letterbox exactly. Don't add pages, cards or new elements (the cream journal version was rejected).
+  - Use `BurnedListReel` (`src/BurnedListRestyle.tsx`) with `tools/clean_plate.py`.
+  - Clean plate: inpaint the title and numerals from the first frame, fill items from the first frame through last-vs-first diffs, and mask emoji boxes whole. Overlay the RGBA plate in ffmpeg, then the new text.
+  - New type: a white Fraunces 600 title with a gold italic second line, gold italic Fraunces numerals, Montserrat 700 28 px single-line items, real app icons (Goprep / Preppy / Runner) and Twemoji.
+  - Keep a thin dark stroke and no shadow. Keep the user's item times (here 3.0 / 4.53 / 6.43 / 8.33 / 10.5 / 12.23). Stream-copy the audio.
+  - Example: `examples/burned-list-font-restyle.props.json` (plate boxes: titles `660:780:520:1070,820:1250:540:610`, items `810:1270:600:1075`, emoji `712:782:626:694,982:1026:886:944`).

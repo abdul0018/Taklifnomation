@@ -16,6 +16,7 @@ import {AngryBoardReel, AngryBoardProps, angryBoardDuration} from './AngryBoard'
 import {LevelBoardReel, LevelBoardProps, levelBoardDuration} from './LevelBoard';
 import {AppRevealReel, AppRevealProps, appRevealDuration} from './AppReveal';
 import {AestheticListReel, AestheticListProps, aestheticListDuration} from './AestheticList';
+import {BurnedListReel, BurnedListProps, burnedListDuration} from './BurnedListRestyle';
 import {CaptionsReel, CaptionsProps, captionsDuration} from './Captions';
 import {PhoneMockReel, PhoneMockProps, phoneMockDuration} from './PhoneMock';
 import {InvitationReel, InvitationProps, invitationDuration} from './Invitation';
@@ -192,6 +193,16 @@ export const RemotionRoot: React.FC = () => (
       durationInFrames={530}
       defaultProps={{video: '', band: {y: 552, h: 816}, card: {x: 520, y: 600, w: 530, h: 740}, eyebrow: '', title: [], items: [], end: 10} as AestheticListProps}
       calculateMetadata={({props}: {props: AestheticListProps}) => ({durationInFrames: aestheticListDuration(props, FPS)})}
+    />
+    <Composition
+      id="BurnedListReel"
+      component={BurnedListReel}
+      width={1080}
+      height={1920}
+      fps={FPS}
+      durationInFrames={530}
+      defaultProps={{title: ['', ''], titleX: 790, titleY: 680, numX: 540, textX: 610, items: [], end: 10} as BurnedListProps}
+      calculateMetadata={({props}: {props: BurnedListProps}) => ({durationInFrames: burnedListDuration(props, FPS)})}
     />
     <Composition
       id="AngryBoardReel"

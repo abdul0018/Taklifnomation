@@ -1,0 +1,52 @@
+{
+ "title": [
+  "IELTSdan 8 olish va",
+  "Boy bo‘lish uchun"
+ ],
+ "titleIcon": "emoji/1f4b0.svg",
+ "titleX": 790,
+ "titleY": 676,
+ "numX": 520,
+ "textX": 582,
+ "end": 12.84,
+ "items": [
+  {
+   "text": "23:00 dan keyin uxlang",
+   "at": 3.0,
+   "y": 818,
+   "icon": "emoji/1f319.svg"
+  },
+  {
+   "text": "Bomdoddan keyin dars qiling",
+   "at": 4.53,
+   "y": 896,
+   "icon": "emoji/1f305.svg"
+  },
+  {
+   "text": "Ko‘p kitob o‘qing",
+   "at": 6.43,
+   "y": 974,
+   "icon": "emoji/1f4da.svg"
+  },
+  {
+   "text": "Goprep.gg saytida Reading",
+   "at": 8.33,
+   "y": 1052,
+   "icon": "logos/goprep.svg"
+  },
+  {
+   "text": "Preppy AI bilan gaplashing",
+   "at": 10.5,
+   "y": 1130,
+   "icon": "logos/preppy.png",
+   "iconRound": true
+  },
+  {
+   "text": "IELTS Runner o‘yini",
+   "at": 12.23,
+   "y": 1208,
+   "icon": "logos/runner_tile.png",
+   "iconRound": true
+  }
+ ]
+}
