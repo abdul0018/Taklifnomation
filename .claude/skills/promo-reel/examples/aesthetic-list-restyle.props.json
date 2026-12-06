@@ -1,0 +1,53 @@
+{
+ "video": "video.mp4",
+ "band": {
+  "y": 551,
+  "h": 818
+ },
+ "card": {
+  "x": 496,
+  "y": 596,
+  "w": 548,
+  "h": 728
+ },
+ "eyebrow": "6 ta oddiy odat",
+ "title": [
+  "IELTSdan 8 olish",
+  "va boy bo‘lish uchun"
+ ],
+ "accent": "kundalik ritual",
+ "brand": "goprep.gg",
+ "end": 12.84,
+ "items": [
+  {
+   "text": "23:00 dan keyin uxlang",
+   "at": 0.85,
+   "emoji": "emoji/1f319.svg"
+  },
+  {
+   "text": "Bomdoddan keyin dars",
+   "at": 2.95,
+   "emoji": "emoji/1f305.svg"
+  },
+  {
+   "text": "Ko‘p kitob o‘qing",
+   "at": 4.45,
+   "emoji": "emoji/1f4da.svg"
+  },
+  {
+   "text": "Goprep.gg – Reading",
+   "at": 6.25,
+   "icon": "logos/goprep.svg"
+  },
+  {
+   "text": "Preppy AI bilan gaplashing",
+   "at": 8.95,
+   "icon": "logos/preppy.png"
+  },
+  {
+   "text": "IELTS Runner o‘yini",
+   "at": 11.05,
+   "icon": "logos/runner_tile.png"
+  }
+ ]
+}
