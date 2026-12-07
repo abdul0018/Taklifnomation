@@ -1,0 +1,132 @@
+{
+ "video": "video.mp4",
+ "clean": true,
+ "mirror": true,
+ "row": {
+  "y": 170,
+  "raise": 30,
+  "scale": 1.0
+ },
+ "pillY": 1300,
+ "end": 15.46,
+ "logoSize": 160,
+ "topics": [
+  {
+   "title": "So‘z yodlash",
+   "emoji": "emoji/1f4da.svg",
+   "start": 0.0,
+   "reveal": [
+    1.3,
+    2.2,
+    2.95
+   ],
+   "logos": [
+    {
+     "name": "Duolingo",
+     "kind": "img",
+     "file": "logos/duolingo.png"
+    },
+    {
+     "name": "Anki",
+     "kind": "img",
+     "file": "logos/anki.png",
+     "radius": 0
+    },
+    {
+     "name": "IELTS Runner",
+     "kind": "img",
+     "file": "logos/runner_tile.png",
+     "radius": 28
+    }
+   ]
+  },
+  {
+   "title": "IELTS Listening",
+   "emoji": "emoji/1f3a7.svg",
+   "logos": [
+    {
+     "name": "Netflix",
+     "kind": "img",
+     "file": "logos/netflix.png"
+    },
+    {
+     "name": "BBC Podcast",
+     "kind": "img",
+     "file": "logos/bbc_sounds.png"
+    },
+    {
+     "name": "Goprep.gg",
+     "kind": "img",
+     "file": "logos/goprep.svg"
+    }
+   ],
+   "start": 3.45,
+   "reveal": [
+    5.2,
+    5.85,
+    6.5
+   ]
+  },
+  {
+   "title": "IELTS Speaking",
+   "emoji": "emoji/1f5e3.svg",
+   "start": 7.2,
+   "reveal": [
+    9.2,
+    9.95,
+    10.9
+   ],
+   "logos": [
+    {
+     "name": "ChatGPT",
+     "kind": "mask",
+     "file": "logos/openai.svg",
+     "color": "#000000",
+     "scale": 0.9
+    },
+    {
+     "name": "HelloTalk",
+     "kind": "img",
+     "file": "logos/hellotalk.png"
+    },
+    {
+     "name": "Preppy AI",
+     "kind": "img",
+     "file": "logos/preppy_angry.png",
+     "radius": 0,
+     "scale": 1.12
+    }
+   ]
+  },
+  {
+   "title": "IELTS Writing",
+   "emoji": "emoji/270d.svg",
+   "logos": [
+    {
+     "name": "Notebook",
+     "kind": "img",
+     "file": "emoji/1f4d3.svg",
+     "radius": 0
+    },
+    {
+     "name": "ChatGPT",
+     "kind": "mask",
+     "file": "logos/openai.svg",
+     "color": "#000000",
+     "scale": 0.9
+    },
+    {
+     "name": "Goprep.gg",
+     "kind": "img",
+     "file": "logos/goprep.svg"
+    }
+   ],
+   "start": 11.1,
+   "reveal": [
+    12.95,
+    13.7,
+    14.85
+   ]
+  }
+ ]
+}
