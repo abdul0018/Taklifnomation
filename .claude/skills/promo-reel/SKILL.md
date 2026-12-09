@@ -897,3 +897,7 @@ For restyling the user's own handmade list edits ("IELTSdan 8 olish va Boy bo'li
   - Keep a thin dark stroke and no shadow. Keep the user's item times (here 3.0 / 4.53 / 6.43 / 8.33 / 10.5 / 12.23). Stream-copy the audio.
   - Example: `examples/burned-list-font-restyle.props.json` (plate boxes: titles `660:780:520:1070,820:1250:540:610`, items `810:1270:600:1075`, emoji `712:782:626:694,982:1026:886:944`).
 - **Writing tier picks (user update, 2026-12-07):** YOMON Notebook (Twemoji 📓 `emoji/1f4d3.svg`), YAXSHI ChatGPT, AJOYIB Goprep.gg. With the Listening picks above, these are the user's defaults. Example: `examples/ielts-tiers-tshirt-4topics.props.json`.
+- **"AI vs AI" argument clip** (a phone Preppy and a laptop Preppy talking to each other): read the exact lines from the laptop's on-screen transcript (crop the transcript strip once per second and tile it). The laptop's "YOU" line is the phone's speech as misheard by the AI, so don't trust it.
+  - Captions go on the dark keyboard (y 1650), each prefixed with a speaker icon (💻 laptop / 📲 phone; 📱 renders as a thin bar). The escalating "NIMAAA?!" ending goes in yellow with 🤯/🔥.
+  - The hook "2 ta AI **janjallashib qoldi** 😂" sits over the curtain (y 330) for the whole clip. Stream-copy the audio.
+  - Example: `examples/preppy-vs-preppy-captions.props.json`.

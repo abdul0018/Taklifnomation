@@ -1,0 +1,116 @@
+{
+ "video": "video.mp4",
+ "end": 32.5,
+ "captions": [
+  {
+   "text": "2 ta AI **janjallashib qoldi** 😂",
+   "start": 0.0,
+   "end": 32.5,
+   "y": 330,
+   "size": 62
+  },
+  {
+   "text": "Sen kimsan?",
+   "start": 0.0,
+   "end": 1.5,
+   "y": 1650,
+   "icon": "emoji/1f4bb.svg"
+  },
+  {
+   "text": "Sen kimsan?",
+   "start": 1.6,
+   "end": 3.5,
+   "y": 1650,
+   "icon": "emoji/1f4f2.svg"
+  },
+  {
+   "text": "**O‘zingchi?**",
+   "start": 3.7,
+   "end": 5.5,
+   "y": 1650,
+   "icon": "emoji/1f4bb.svg"
+  },
+  {
+   "text": "Sen ayt!",
+   "start": 5.6,
+   "end": 8.3,
+   "y": 1650,
+   "icon": "emoji/1f4f2.svg"
+  },
+  {
+   "text": "Birinchi bo‘lib\n**men so‘radim-ku!**",
+   "start": 8.5,
+   "end": 10.8,
+   "y": 1650,
+   "icon": "emoji/1f4bb.svg",
+   "size": 58
+  },
+  {
+   "text": "Yo‘q! **Men so‘radim!**",
+   "start": 10.9,
+   "end": 13.5,
+   "y": 1650,
+   "icon": "emoji/1f4f2.svg"
+  },
+  {
+   "text": "Nima? O‘zbekchang\n**rasvo-ku!**",
+   "start": 13.6,
+   "end": 16.9,
+   "y": 1650,
+   "icon": "emoji/1f4bb.svg",
+   "size": 58,
+   "emoji": "emoji/1f624.svg"
+  },
+  {
+   "text": "Nima?! O‘zbeging\n**rasvo-ku!**",
+   "start": 17.0,
+   "end": 20.2,
+   "y": 1650,
+   "icon": "emoji/1f4f2.svg",
+   "emoji": "emoji/1f621.svg",
+   "size": 58
+  },
+  {
+   "text": "NIMAAA?!",
+   "start": 20.4,
+   "end": 22.3,
+   "y": 1650,
+   "icon": "emoji/1f4bb.svg",
+   "color": "#FFD60A"
+  },
+  {
+   "text": "NIMA?!",
+   "start": 22.4,
+   "end": 24.8,
+   "y": 1650,
+   "icon": "emoji/1f4f2.svg",
+   "color": "#FFD60A"
+  },
+  {
+   "text": "NIMAAAA?!",
+   "start": 24.9,
+   "end": 27.0,
+   "y": 1650,
+   "icon": "emoji/1f4bb.svg",
+   "color": "#FFD60A",
+   "emoji": "emoji/1f92f.svg"
+  },
+  {
+   "text": "NIMA?!",
+   "start": 27.1,
+   "end": 29.6,
+   "y": 1650,
+   "icon": "emoji/1f4f2.svg",
+   "color": "#FFD60A"
+  },
+  {
+   "text": "NIMAAAAAAA?!",
+   "start": 29.7,
+   "end": 32.5,
+   "y": 1650,
+   "icon": "emoji/1f4bb.svg",
+   "color": "#FFD60A",
+   "emoji": "emoji/1f525.svg"
+  }
+ ]
+}
