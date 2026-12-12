@@ -17,6 +17,7 @@ import {LevelBoardReel, LevelBoardProps, levelBoardDuration} from './LevelBoard'
 import {AppRevealReel, AppRevealProps, appRevealDuration} from './AppReveal';
 import {AestheticListReel, AestheticListProps, aestheticListDuration} from './AestheticList';
 import {BurnedListReel, BurnedListProps, burnedListDuration} from './BurnedListRestyle';
+import {EssentialsReel, EssentialsProps, essentialsDuration} from './EssentialsBoard';
 import {CaptionsReel, CaptionsProps, captionsDuration} from './Captions';
 import {PhoneMockReel, PhoneMockProps, phoneMockDuration} from './PhoneMock';
 import {InvitationReel, InvitationProps, invitationDuration} from './Invitation';
@@ -193,6 +194,16 @@ export const RemotionRoot: React.FC = () => (
       durationInFrames={530}
       defaultProps={{video: '', band: {y: 552, h: 816}, card: {x: 520, y: 600, w: 530, h: 740}, eyebrow: '', title: [], items: [], end: 10} as AestheticListProps}
       calculateMetadata={({props}: {props: AestheticListProps}) => ({durationInFrames: aestheticListDuration(props, FPS)})}
+    />
+    <Composition
+      id="EssentialsReel"
+      component={EssentialsReel}
+      width={1080}
+      height={1920}
+      fps={FPS}
+      durationInFrames={300}
+      defaultProps={{card: {x: 40, y: 860, w: 1000, h: 980}, title: '', script: '', cta: '', items: [], end: 10} as EssentialsProps}
+      calculateMetadata={({props}: {props: EssentialsProps}) => ({durationInFrames: essentialsDuration(props, FPS)})}
     />
     <Composition
       id="BurnedListReel"
