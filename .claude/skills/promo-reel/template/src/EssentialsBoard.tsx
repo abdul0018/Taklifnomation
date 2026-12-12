@@ -32,6 +32,8 @@ export type EBItem = {name: string; app: string; desc: string; logo: string; at:
 export type EssentialsProps = {
   video?: string; overlayOnly?: boolean;
   card: {x: number; y: number; w: number; h: number}; bg?: string;
+  /** visual scale of the whole card (layout is authored at w=1000); card x/y are the on-screen top-left */
+  scale?: number;
   title: string; script: string; cta: string;
   inAt?: number; items: EBItem[]; end: number;
 };
@@ -77,7 +79,8 @@ export const EssentialsReel: React.FC<EssentialsProps> = (p) => {
   return (
     <AbsoluteFill>
       {!p.overlayOnly && p.video && <OffthreadVideo src={staticFile(p.video)} />}
-      <div style={{position: 'absolute', left: x, top: y, width: w, height: h, borderRadius: 34, background: p.bg ?? '#F3ECE3', border: '2px solid rgba(122,90,58,.22)',
+      <div style={{position: 'absolute', left: x, top: y, width: w, height: h, transform: `scale(${p.scale ?? 1})`, transformOrigin: '0 0'}}>
+      <div style={{position: 'absolute', left: 0, top: 0, width: w, height: h, borderRadius: 34, background: p.bg ?? '#F3ECE3', border: '2px solid rgba(122,90,58,.22)',
         opacity: interpolate(cin, [0, 0.4], [0, 1], clamp), transform: `translateY(${(1 - cin) * 120}px) scale(${0.94 + 0.06 * cin})`, transformOrigin: '50% 100%', overflow: 'hidden'}}>
         <div style={{position: 'absolute', top: 34, width: '100%', textAlign: 'center', fontFamily: SERIF, fontWeight: 500, fontSize: 80, lineHeight: 1, color: INK, letterSpacing: '-0.01em',
           opacity: tIn, transform: `translateY(${(1 - tIn) * 16}px)`}}>{p.title}</div>
@@ -125,6 +128,7 @@ export const EssentialsReel: React.FC<EssentialsProps> = (p) => {
 
         <div style={{position: 'absolute', left: 50, right: 50, bottom: 34, height: 82, borderRadius: 22, background: 'rgba(200,175,150,.55)', textAlign: 'center',
           fontFamily: SANS, fontWeight: 500, fontSize: 33, lineHeight: '82px', color: INK, opacity: ctaIn}}>{p.cta}<LinkIcon size={34} /></div>
+      </div>
       </div>
     </AbsoluteFill>
   );

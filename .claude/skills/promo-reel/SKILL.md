@@ -916,4 +916,8 @@ From a beige minimal product infographic ("5 prayer essentials / I actually use 
 - **Text width:** keep `TW` ≤ 262 with the tiles 6 px off the centre gap. Wider text runs into the tiles.
 - **Footer:** a bottom pill reads "All the links are in the description 🔗" (tan, 55%).
 - **Output:** render with `overlayOnly` and use the §23 composite. Outside the card, PSNR is ≈ 50 dB.
+- **Size and language:** the user prefers it smaller and short, with Uzbek text. Use `scale: 0.78` (the layout is authored at w=1000; card x/y give the on-screen top-left, e.g. `{x:150, y:1120, w:1000, h:850}`).
+  - Uzbek labels: Tinglash / O‘qish / Yozish / Gapirish.
+  - Keep each description to one short line ("bepul podkastlar").
+  - Title "4 ta IELTS manbasi", script "o'zim ishlataman ♥", CTA "Linklar izohda 🔗".
 - Example: `examples/ielts-essentials-board-car.props.json` (Listening→YouTube, Reading→Goprep.gg, Writing→Goprep.gg, Speaking→Preppy AI).

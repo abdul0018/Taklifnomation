@@ -1,8 +1,8 @@
-{"overlayOnly": true, "card": {"x": 40, "y": 860, "w": 1000, "h": 990},
- "title": "4 IELTS essentials", "script": "I actually use", "cta": "All the links are in the description", "inAt": 0.1,
+{"overlayOnly": true, "card": {"x": 150, "y": 1120, "w": 1000, "h": 850}, "scale": 0.78,
+ "title": "4 ta IELTS manbasi", "script": "o'zim ishlataman", "cta": "Linklar izohda", "inAt": 0.1,
  "items": [
-  {"name": "Listening", "app": "YouTube", "desc": "real accents, free podcasts", "logo": "logos/youtube.svg", "at": 0.74, "appAt": 1.66},
-  {"name": "Reading", "app": "Goprep.gg", "desc": "real exam-style passages", "logo": "logos/goprep.svg", "at": 2.38, "appAt": 3.2, "logoScale": 1.15},
-  {"name": "Writing", "app": "Goprep.gg", "desc": "instant band score feedback", "logo": "logos/goprep.svg", "at": 4.56, "appAt": 5.24, "logoScale": 1.15},
-  {"name": "Speaking", "app": "Preppy AI", "desc": "AI speaking partner 24/7", "logo": "logos/preppy.png", "at": 6.3, "appAt": 7.02}
+  {"name": "Tinglash", "app": "YouTube", "desc": "bepul podkastlar", "logo": "logos/youtube.svg", "at": 0.74, "appAt": 1.66},
+  {"name": "O‘qish", "app": "Goprep.gg", "desc": "imtihon matnlari", "logo": "logos/goprep.svg", "at": 2.38, "appAt": 3.2, "logoScale": 1.15},
+  {"name": "Yozish", "app": "Goprep.gg", "desc": "darhol ball oling", "logo": "logos/goprep.svg", "at": 4.56, "appAt": 5.24, "logoScale": 1.15},
+  {"name": "Gapirish", "app": "Preppy AI", "desc": "AI suhbatdosh", "logo": "logos/preppy.png", "at": 6.3, "appAt": 7.02}
  ], "end": 8.7}
