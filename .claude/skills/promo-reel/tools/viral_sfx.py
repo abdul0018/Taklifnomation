@@ -7,6 +7,8 @@ Modelled on the sound *types* that dominate TikTok/Instagram tier lists, ranking
   correct.wav  bright two-note "correct answer" chime, C6 -> E6 (good pick)
   boom.wav     deep cinematic bass boom with saturated sub, pitch dive + long tail (the best pick / punchline)
   sparkle.wav  glittery magic shimmer, random high bell blips (sits on top of the boom)
+  tick.wav     countdown clock tick;  riser.wav  tension riser into a reveal
+  punch.wav    punch-in hit for kinetic words;  key.wav  typing tap
 """
 import sys, os, wave
 import numpy as np
@@ -90,8 +92,39 @@ def sparkle(d=1.1):
     return L, R
 
 
+def tick(d=0.09):
+    """clock tick: woody click, 2 resonances (countdown timers)"""
+    t = T(d); n = rng.standard_normal(len(t))
+    x = bp(n, 1800, 5200) * np.exp(-t / 0.006) + 0.5 * np.sin(2 * np.pi * 1150 * t) * np.exp(-t / 0.018)
+    return x, x
+
+
+def riser(d=1.1):
+    """tension riser: noise + detuned saw sweeping up, swelling to the cut"""
+    t = T(d); f = 180 * (1400 / 180) ** (t / d)
+    ph = np.cumsum(f) / SR
+    saw = sum(((ph * k) % 1.0) * 2 - 1 for k in (1.0, 1.007)) / 2
+    x = 0.55 * lp(saw, 4000) + 0.45 * bp(rng.standard_normal(len(t)), 900, 9000)
+    x *= (t / d) ** 2.2
+    return x * (1 - 0.1 * np.sin(2 * np.pi * 9 * t)), x
+
+
+def punch(d=0.45):
+    """punch-in hit for kinetic words: short sub thump + snap"""
+    t = T(d); f = 60 + 160 * np.exp(-t / 0.025)
+    x = np.tanh(3 * np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t / 0.12)) / np.tanh(3)
+    x += 0.5 * bp(rng.standard_normal(len(t)), 2000, 9000) * np.exp(-t / 0.003)
+    return x, x
+
+
+def key(d=0.07):
+    """keyboard/phone key tap (typing a comment)"""
+    t = T(d); x = bp(rng.standard_normal(len(t)), 2500, 7000) * np.exp(-t / 0.004) + 0.4 * np.sin(2 * np.pi * 420 * t) * np.exp(-t / 0.01)
+    return x, x
+
+
 if __name__ == '__main__':
     OUT = sys.argv[1] if len(sys.argv) > 1 else '.'; os.makedirs(OUT, exist_ok=True)
-    for name, fn, pk in (('whoosh', whoosh, -2), ('pop', pop, -1), ('wrong', wrong, -2), ('correct', correct, -1.5), ('boom', boom, -0.5), ('sparkle', sparkle, -3)):
+    for name, fn, pk in (('whoosh', whoosh, -2), ('pop', pop, -1), ('wrong', wrong, -2), ('correct', correct, -1.5), ('boom', boom, -0.5), ('sparkle', sparkle, -3), ('tick', tick, -3), ('riser', riser, -3), ('punch', punch, -1), ('key', key, -6)):
         save(name + '.wav', *fn(), peak_db=pk)
-    print('wrote whoosh, pop, wrong, correct, boom, sparkle to', OUT)
+    print('wrote whoosh, pop, wrong, correct, boom, sparkle, tick, riser, punch, key to', OUT)

@@ -1,0 +1,13 @@
+{"clip": "clip.mp4",
+ "hook": {"title": [{"w": "BU", "at": 0.05}, {"w": "SAVOLDA", "at": 0.2}], "sub": "ko‘pchilik adashadi", "subAt": 0.5,
+          "tags": [{"label": "goprep.gg", "x": 30, "y": 33.5, "at": 0.35}, {"label": "Preppy 🔥", "x": 72, "y": 33.5, "at": 0.8}]},
+ "question": {"start": 1.42, "label": "Preppy so‘raydi:", "words": [{"w": "Qaysi", "at": 1.5, "accent": true}, {"w": "biri", "at": 1.78, "accent": true}, {"w": "to‘g‘ri?", "at": 1.98}]},
+ "options": [
+  {"start": 2.75, "letter": "A", "words": [{"w": "I", "at": 3.0}, {"w": "DO", "at": 3.06, "punch": true}, {"w": "my", "at": 3.34}, {"w": "homework", "at": 3.56}]},
+  {"start": 5.3, "letter": "B", "words": [{"w": "I", "at": 5.45}, {"w": "MAKE", "at": 5.52, "punch": true}, {"w": "my", "at": 5.76}, {"w": "homework", "at": 5.94}]}
+ ],
+ "orWord": {"start": 4.4, "text": "YOKI", "at": 4.7, "q": 4.95},
+ "decide": {"start": 6.6, "title": "Qaysi biri to‘g‘ri?", "timerAt": 6.95, "timerEnd": 8.35, "correct": 0, "wrongAt": 8.4, "rightAt": 8.95,
+            "rules": [{"k": "DO", "v": "vazifa, ish bajarish", "at": 9.35}, {"k": "MAKE", "v": "yangi narsa yaratish", "at": 9.65}]},
+ "cta": {"start": 10.6, "line1": "SAYT HAVOLASINI", "line2": "olmoqchi bo‘lsangiz", "line2At": 11.0, "keyword": "LINK", "keywordAt": 11.55, "comment": "LINK", "commentAt": 12.35},
+ "end": 13.8}
