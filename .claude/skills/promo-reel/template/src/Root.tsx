@@ -18,6 +18,7 @@ import {AppRevealReel, AppRevealProps, appRevealDuration} from './AppReveal';
 import {AestheticListReel, AestheticListProps, aestheticListDuration} from './AestheticList';
 import {BurnedListReel, BurnedListProps, burnedListDuration} from './BurnedListRestyle';
 import {EssentialsReel, EssentialsProps, essentialsDuration} from './EssentialsBoard';
+import {NotesReel, NotesProps, notesDuration} from './NotesBoard';
 import {CaptionsReel, CaptionsProps, captionsDuration} from './Captions';
 import {PhoneMockReel, PhoneMockProps, phoneMockDuration} from './PhoneMock';
 import {InvitationReel, InvitationProps, invitationDuration} from './Invitation';
@@ -194,6 +195,16 @@ export const RemotionRoot: React.FC = () => (
       durationInFrames={530}
       defaultProps={{video: '', band: {y: 552, h: 816}, card: {x: 520, y: 600, w: 530, h: 740}, eyebrow: '', title: [], items: [], end: 10} as AestheticListProps}
       calculateMetadata={({props}: {props: AestheticListProps}) => ({durationInFrames: aestheticListDuration(props, FPS)})}
+    />
+    <Composition
+      id="NotesReel"
+      component={NotesReel}
+      width={1080}
+      height={1920}
+      fps={FPS}
+      durationInFrames={300}
+      defaultProps={{title: '', teacher: '', cloud: '', clipAt: 0.3, clipLabel: '', quoteTitle: '', quote: [], banner: {text: '', at: 1}, cards: [], orWord: {text: '', at: 1}, verdictAt: 8, rules: [], footer: {text: '', pill: '', at: 9, bottom: ''}, end: 10} as NotesProps}
+      calculateMetadata={({props}: {props: NotesProps}) => ({durationInFrames: notesDuration(props, FPS)})}
     />
     <Composition
       id="EssentialsReel"

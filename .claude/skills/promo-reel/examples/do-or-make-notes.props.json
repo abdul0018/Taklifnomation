@@ -1,0 +1,96 @@
+{
+ "title": "Do or Make?",
+ "teacher": "Teacher : Preppy (goprep.gg)",
+ "cloud": "Kichik so‘z, katta farq!",
+ "clip": "clip.mp4",
+ "clipAt": 0.3,
+ "clipLabel": "Preppy so‘radi",
+ "quoteTitle": "Preppy’s question",
+ "quote": [
+  {
+   "text": "Qaysi biri to‘g‘ri?",
+   "at": 1.5,
+   "color": "#C2185B"
+  },
+  {
+   "text": "I do my homework",
+   "at": 3.0,
+   "mark": "→"
+  },
+  {
+   "text": "yoki…",
+   "at": 4.65,
+   "color": "#B7791F"
+  },
+  {
+   "text": "I make my homework?",
+   "at": 5.4,
+   "mark": "→"
+  }
+ ],
+ "banner": {
+  "text": "Qaysi biri to‘g‘ri?",
+  "at": 1.5
+ },
+ "cards": [
+  {
+   "sentence": "I do my homework",
+   "key": "do",
+   "tr": "Men uy vazifamni qilaman",
+   "color": "#2A5BA8",
+   "at": 3.0,
+   "ok": true
+  },
+  {
+   "sentence": "I make my homework",
+   "key": "make",
+   "tr": "Men uy vazifamni yasayman?",
+   "color": "#D9822B",
+   "at": 5.4,
+   "ok": false
+  }
+ ],
+ "orWord": {
+  "text": "yoki",
+  "at": 4.65
+ },
+ "verdictAt": 7.5,
+ "rules": [
+  {
+   "title": "DO = bajarish",
+   "color": "#2A5BA8",
+   "items": [
+    "do homework",
+    "do housework",
+    "do exercise",
+    "do the dishes"
+   ],
+   "at": 8.5
+  },
+  {
+   "title": "MAKE = yaratish",
+   "color": "#D6336C",
+   "items": [
+    "make a cake",
+    "make a mistake",
+    "make a decision",
+    "make friends"
+   ],
+   "at": 9.2,
+   "spiral": true
+  }
+ ],
+ "footer": {
+  "text": "Preppy bilan gapirib mashq qiling",
+  "pill": "goprep.gg",
+  "logo": "logos/goprep.svg",
+  "at": 10.0,
+  "bottom": "Har kuni mashq qiling. Ishonch bilan gapiring."
+ },
+ "end": 11.6,
+ "hint": {
+  "text": "Javobingiz qaysi? 🤔",
+  "at": 6.5,
+  "out": 8.4
+ }
+}
