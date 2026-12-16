@@ -25,8 +25,13 @@ export type CaptionsProps = {
   title?: {text: string; at: number; y: number; size?: number; emoji?: string; color?: string};
   /** one-word fast captions: hard cut between words (no fade), snappier pop with a tiny tilt, uppercase */
   fast?: boolean;
+  /** minimal creator subtitles (ref: "How to create UI animation" reel): small white Inter Tight 600, 1-2 words,
+   *  no stroke, no shadow, no pop: a 3-frame fade + 10 px rise, hard out. Sits on a dark area (shirt/hoodie). */
+  minimal?: boolean;
 };
 let FAST = false;
+let MINIMAL = false;
+const MIN_FONT = "'Inter Tight Variable', 'Inter Tight', 'Montserrat', sans-serif";
 
 const useT = () => { const f = useCurrentFrame(); const {fps} = useVideoConfig(); return {f, fps, s: (x: number) => Math.round(x * fps)}; };
 
@@ -41,6 +46,15 @@ const Caption: React.FC<{c: Cap}> = ({c}) => {
   if (f < a || f >= b) return null;
   const p = FAST ? spring({frame: f - a, fps, config: {damping: 9, stiffness: 420, mass: 0.45}}) : spring({frame: f - a, fps, config: {damping: 12, stiffness: 240, mass: 0.6}});
   const o = FAST ? 1 : interpolate(f, [b - 4, b], [1, 0], clamp);
+  if (MINIMAL) {
+    const size = c.size ?? 48;
+    const k = interpolate(f - a, [0, 3], [0, 1], {...clamp, easing: Easing.out(Easing.quad)});
+    return (
+      <div style={{position: 'absolute', left: 60, right: 60, top: (c.y ?? 1500) - size, display: 'flex', justifyContent: 'center', opacity: k, transform: `translateY(${(1 - k) * 10}px)`}}>
+        <div style={{fontFamily: MIN_FONT, fontWeight: 600, fontSize: size, lineHeight: 1.15, color: c.color ?? '#fff', letterSpacing: '-0.01em', whiteSpace: 'nowrap'}}>{c.text.replace(/\*\*/g, '')}</div>
+      </div>
+    );
+  }
   const size = c.size ?? 66;
   return (
     <div style={{position: 'absolute', left: 50, right: 50, top: (c.y ?? 960) - size, display: 'flex', justifyContent: 'center', opacity: o * Math.min(1, p * 2)}}>
@@ -101,7 +115,7 @@ const Title: React.FC<NonNullable<CaptionsProps['title']>> = (t) => {
   );
 };
 
-export const CaptionsReel: React.FC<CaptionsProps> = (p) => { FAST = !!p.fast; return (
+export const CaptionsReel: React.FC<CaptionsProps> = (p) => { FAST = !!p.fast; MINIMAL = !!p.minimal; return (
   <AbsoluteFill style={{background: p.overlayOnly ? 'transparent' : '#000'}}>
     {!p.overlayOnly && <OffthreadVideo src={src(p.video)} style={{width: '100%', height: '100%', objectFit: 'cover'}} toneMapped={false} />}
     {p.chips && <Chips {...p.chips} />}

@@ -584,6 +584,12 @@ Use it when the user sends a finished-looking clip (own cuts, inserts and music 
   - **Freeze frame for the answer:** the phone often moves at the end, so the last frames blur. Pick the sharpest frame (Laplacian variance over the face crop), cut the input there (`-t`) and `tpad=stop_mode=clone`. Never clone a blurry last frame.
   - SFX: a click on each caption section, pop on the title, click + correct per answer, pop + sparkle on the tie-in.
   - Example: `examples/hear-vs-listen-captions.props.json`.
+  - **The user then said: "no need freeze, just caption and no need text overlay like video title".** For a plain talking clip, default to captions only. Don't trim, freeze, add a title or add answer cards unless asked.
+- **Minimal creator subtitles (`minimal: true`):** the reference is the "How to create UI animation" reel.
+  - Small white Inter Tight 600 at 48 px, 1–2 words per cue, exactly as spoken (lowercase mid-sentence, keep the punctuation).
+  - No stroke, no shadow, no emoji, no yellow, no pop: a 3-frame fade and a 10 px rise, then a hard out.
+  - Put the text over a dark area (hoodie/shirt, y≈1520). Footage and audio stay untouched (`-map 0:a:0`), with no SFX.
+  - Example: `examples/minimal-captions-hear-listen.props.json`.
 - **"Men tentakman" episode** (Man + Ten + Tag + Man; "Belgi-chi?" → Tag). Preppy then rages "O'zing tentaksan, churban!", followed by "300'ni o'zbekcha ayt-chi?" → "Uch yuz…".
   - The user's clip already had a burned-in hook box at y 140–320 and an end caption at about y 1450 (26–28 s). Keep clear of both.
   - Placement: captions over the blank lower laptop screen (y 1470, white text with a black stroke reads fine on the white screen). Chips and the title over the keyboard (y 1745).
