@@ -1,6 +1,7 @@
 import React from 'react';
-import {AbsoluteFill, Easing, Img, OffthreadVideo, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, Easing, Img, OffthreadVideo, continueRender, delayRender, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import '@fontsource/montserrat/900.css';
+import '@fontsource/unbounded/800.css';
 import {clamp, src} from './kit';
 
 /**
@@ -28,9 +29,18 @@ export type CaptionsProps = {
   /** minimal creator subtitles (ref: "How to create UI animation" reel): small white Inter Tight 600, 1-2 words,
    *  no stroke, no shadow, no pop: a 3-frame fade + 10 px rise, hard out. Sits on a dark area (shirt/hoodie). */
   minimal?: boolean;
+  /** minimal look: 'white' (small Inter Tight 600) or 'yellow' (big wide Unbounded 800 uppercase, like a yellow
+   *  "ANIMATION" title: #F5E21B, no stroke/shadow). */
+  minimalLook?: 'white' | 'yellow';
 };
 let FAST = false;
 let MINIMAL = false;
+let MIN_LOOK: 'white' | 'yellow' = 'white';
+const WIDE_FONT = "'Unbounded', 'Montserrat', sans-serif";
+if (typeof document !== 'undefined') {
+  const h = delayRender('caption fonts');
+  Promise.all(['800 80px Unbounded', '900 80px Montserrat'].map((f) => document.fonts.load(f, 'AaQ‘?'))).then(() => continueRender(h)).catch(() => continueRender(h));
+}
 const MIN_FONT = "'Inter Tight Variable', 'Inter Tight', 'Montserrat', sans-serif";
 
 const useT = () => { const f = useCurrentFrame(); const {fps} = useVideoConfig(); return {f, fps, s: (x: number) => Math.round(x * fps)}; };
@@ -47,11 +57,13 @@ const Caption: React.FC<{c: Cap}> = ({c}) => {
   const p = FAST ? spring({frame: f - a, fps, config: {damping: 9, stiffness: 420, mass: 0.45}}) : spring({frame: f - a, fps, config: {damping: 12, stiffness: 240, mass: 0.6}});
   const o = FAST ? 1 : interpolate(f, [b - 4, b], [1, 0], clamp);
   if (MINIMAL) {
-    const size = c.size ?? 48;
+    const Y = MIN_LOOK === 'yellow';
+    const size = c.size ?? (Y ? 88 : 48);
     const k = interpolate(f - a, [0, 3], [0, 1], {...clamp, easing: Easing.out(Easing.quad)});
     return (
       <div style={{position: 'absolute', left: 60, right: 60, top: (c.y ?? 1500) - size, display: 'flex', justifyContent: 'center', opacity: k, transform: `translateY(${(1 - k) * 10}px)`}}>
-        <div style={{fontFamily: MIN_FONT, fontWeight: 600, fontSize: size, lineHeight: 1.15, color: c.color ?? '#fff', letterSpacing: '-0.01em', whiteSpace: 'nowrap'}}>{c.text.replace(/\*\*/g, '')}</div>
+        <div style={{fontFamily: Y ? WIDE_FONT : MIN_FONT, fontWeight: Y ? 800 : 600, fontSize: size, lineHeight: 1.1, color: c.color ?? (Y ? '#F5E21B' : '#fff'),
+          letterSpacing: Y ? '-0.02em' : '-0.01em', textTransform: Y ? 'uppercase' : undefined, whiteSpace: 'nowrap'}}>{c.text.replace(/\*\*/g, '')}</div>
       </div>
     );
   }
@@ -115,7 +127,7 @@ const Title: React.FC<NonNullable<CaptionsProps['title']>> = (t) => {
   );
 };
 
-export const CaptionsReel: React.FC<CaptionsProps> = (p) => { FAST = !!p.fast; MINIMAL = !!p.minimal; return (
+export const CaptionsReel: React.FC<CaptionsProps> = (p) => { FAST = !!p.fast; MINIMAL = !!p.minimal; MIN_LOOK = p.minimalLook ?? 'white'; return (
   <AbsoluteFill style={{background: p.overlayOnly ? 'transparent' : '#000'}}>
     {!p.overlayOnly && <OffthreadVideo src={src(p.video)} style={{width: '100%', height: '100%', objectFit: 'cover'}} toneMapped={false} />}
     {p.chips && <Chips {...p.chips} />}

@@ -590,6 +590,10 @@ Use it when the user sends a finished-looking clip (own cuts, inserts and music 
   - No stroke, no shadow, no emoji, no yellow, no pop: a 3-frame fade and a 10 px rise, then a hard out.
   - Put the text over a dark area (hoodie/shirt, y≈1520). Footage and audio stay untouched (`-map 0:a:0`), with no SFX.
   - Example: `examples/minimal-captions-hear-listen.props.json`.
+  - **`minimalLook: 'yellow'`:** the user asked for the captions "a bit bigger like this yellow caption" (the reference's "ANIMATION" title). Use Unbounded 800 (wide, heavy), uppercase, 88 px, `#F5E21B`, with no stroke or shadow. It uses the same 1–2-word cues and fade.
+    - `@fontsource/unbounded` is in the template deps.
+    - Install fonts *with* save: `npm install --no-save` prunes other extraneous packages. That once dropped architects-daughter, patrick-hand and permanent-marker.
+    - Example: `examples/minimal-captions-yellow-wide.props.json`.
 - **"Men tentakman" episode** (Man + Ten + Tag + Man; "Belgi-chi?" → Tag). Preppy then rages "O'zing tentaksan, churban!", followed by "300'ni o'zbekcha ayt-chi?" → "Uch yuz…".
   - The user's clip already had a burned-in hook box at y 140–320 and an end caption at about y 1450 (26–28 s). Keep clear of both.
   - Placement: captions over the blank lower laptop screen (y 1470, white text with a black stroke reads fine on the white screen). Chips and the title over the keyboard (y 1745).

@@ -1,0 +1,39 @@
+{
+ "video": "",
+ "overlayOnly": true,
+ "minimal": true,
+ "end": 5.966,
+ "captions": [
+  {
+   "text": "Hey,",
+   "start": 1.3,
+   "end": 2.38,
+   "y": 1520
+  },
+  {
+   "text": "hear bilan",
+   "start": 2.42,
+   "end": 2.93,
+   "y": 1520
+  },
+  {
+   "text": "listen",
+   "start": 2.95,
+   "end": 3.26,
+   "y": 1520
+  },
+  {
+   "text": "nima farqi",
+   "start": 3.28,
+   "end": 3.86,
+   "y": 1520
+  },
+  {
+   "text": "bor?",
+   "start": 3.88,
+   "end": 4.6,
+   "y": 1520
+  }
+ ],
+ "minimalLook": "yellow"
+}
