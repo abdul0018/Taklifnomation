@@ -577,6 +577,13 @@ Use it when the user sends a finished-looking clip (own cuts, inserts and music 
   - Set the caption `y` just above the laptop's top edge in that take (960 there, 885 in the hoodie take).
   - In the user's script, a mid-sentence "To'xta" can belong to the next line. Check the RMS gaps.
 - Examples: `examples/preppy-tovuq-captions.props.json` and `examples/preppy-qorqoq-captions.props.json`.
+- **Short question clip ("regular style, creatively"):** e.g. "Hear bilan listen nima farqi bor?" (5.9 s, a selfie in a hoodie).
+  - Trim the dead air before the first word (keep ~0.15 s).
+  - Pin a yellow `title` "HEAR vs LISTEN 🤔" on the first keyword. Caption the question at chest height (y 1500).
+  - Answer it yourself after the last word: stacked answer lines (`**HEAR** = eshitmoq 👂` + a 50 px gloss, `**LISTEN** = tinglamoq 🎧` + gloss), then a tie-in "Shuning uchun IELTS **Listening** 😉".
+  - **Freeze frame for the answer:** the phone often moves at the end, so the last frames blur. Pick the sharpest frame (Laplacian variance over the face crop), cut the input there (`-t`) and `tpad=stop_mode=clone`. Never clone a blurry last frame.
+  - SFX: a click on each caption section, pop on the title, click + correct per answer, pop + sparkle on the tie-in.
+  - Example: `examples/hear-vs-listen-captions.props.json`.
 - **"Men tentakman" episode** (Man + Ten + Tag + Man; "Belgi-chi?" → Tag). Preppy then rages "O'zing tentaksan, churban!", followed by "300'ni o'zbekcha ayt-chi?" → "Uch yuz…".
   - The user's clip already had a burned-in hook box at y 140–320 and an end caption at about y 1450 (26–28 s). Keep clear of both.
   - Placement: captions over the blank lower laptop screen (y 1470, white text with a black stroke reads fine on the white screen). Chips and the title over the keyboard (y 1745).

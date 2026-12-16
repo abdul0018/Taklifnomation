@@ -1,0 +1,12 @@
+{"video": "", "overlayOnly": true, "end": 7.5,
+ "title": {"text": "HEAR vs LISTEN", "at": 1.32, "y": 190, "size": 92, "emoji": "emoji/1f914.svg"},
+ "captions": [
+  {"text": "Hey!", "start": 0.18, "end": 1.25, "y": 1500, "size": 84, "emoji": "emoji/1f44b.svg"},
+  {"text": "**Hear** bilan **listen**", "start": 1.32, "end": 2.15, "y": 1500, "size": 80},
+  {"text": "nima farqi bor?", "start": 2.18, "end": 3.55, "y": 1500, "size": 80},
+  {"text": "**HEAR** = eshitmoq", "start": 3.6, "end": 7.5, "y": 1310, "size": 74, "emoji": "emoji/1f442.svg"},
+  {"text": "ovoz o‘zi quloqqa keladi", "start": 3.75, "end": 7.5, "y": 1400, "size": 50},
+  {"text": "**LISTEN** = tinglamoq", "start": 4.6, "end": 7.5, "y": 1570, "size": 74, "emoji": "emoji/1f3a7.svg"},
+  {"text": "diqqat bilan, ataylab", "start": 4.75, "end": 7.5, "y": 1660, "size": 50},
+  {"text": "Shuning uchun IELTS **Listening**", "start": 6.0, "emoji": "emoji/1f609.svg", "end": 7.5, "y": 1820, "size": 54}
+ ]}
