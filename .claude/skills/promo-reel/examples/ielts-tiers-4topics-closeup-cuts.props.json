@@ -1,0 +1,130 @@
+{
+ "video": "video.mp4",
+ "overlayOnly": true,
+ "clean": true,
+ "mirror": true,
+ "row": {
+  "y": 140,
+  "raise": 30,
+  "scale": 1.0
+ },
+ "logoSize": 192,
+ "pillY": 1650,
+ "end": 13.567,
+ "topics": [
+  {
+   "title": "Lug‘at",
+   "emoji": "emoji/1f4da.svg",
+   "start": 0.0,
+   "reveal": [
+    1.05,
+    1.7,
+    2.15
+   ],
+   "logos": [
+    {
+     "name": "Duolingo",
+     "kind": "img",
+     "file": "logos/duolingo.png"
+    },
+    {
+     "name": "Anki",
+     "kind": "img",
+     "file": "logos/anki.png",
+     "radius": 0
+    },
+    {
+     "name": "IELTS Runner",
+     "kind": "img",
+     "file": "logos/runner_tile.png",
+     "radius": 28
+    }
+   ]
+  },
+  {
+   "title": "IELTS Listening",
+   "emoji": "emoji/1f3a7.svg",
+   "start": 3.05,
+   "reveal": [
+    4.4,
+    5.15,
+    5.65
+   ],
+   "logos": [
+    {
+     "name": "Netflix",
+     "kind": "img",
+     "file": "logos/netflix.png"
+    },
+    {
+     "name": "BBC Podcast",
+     "kind": "img",
+     "file": "logos/bbc_sounds.png"
+    },
+    {
+     "name": "Goprep.gg",
+     "kind": "img",
+     "file": "logos/goprep.svg"
+    }
+   ]
+  },
+  {
+   "title": "IELTS Speaking",
+   "emoji": "emoji/1f5e3.svg",
+   "start": 6.5,
+   "reveal": [
+    7.55,
+    8.35,
+    8.85
+   ],
+   "logos": [
+    {
+     "name": "ChatGPT",
+     "kind": "img",
+     "file": "logos/openai.svg",
+     "scale": 0.9
+    },
+    {
+     "name": "HelloTalk",
+     "kind": "img",
+     "file": "logos/hellotalk.png"
+    },
+    {
+     "name": "Preppy AI",
+     "kind": "img",
+     "file": "logos/preppy_angry.png",
+     "radius": 0
+    }
+   ]
+  },
+  {
+   "title": "IELTS Reading",
+   "emoji": "emoji/1f4d6.svg",
+   "start": 9.7,
+   "reveal": [
+    10.95,
+    11.7,
+    12.25
+   ],
+   "logos": [
+    {
+     "name": "Google Translate",
+     "kind": "img",
+     "file": "logos/google_translate.png",
+     "radius": 0
+    },
+    {
+     "name": "Engnovate",
+     "kind": "img",
+     "file": "logos/engnovate.png",
+     "radius": 0
+    },
+    {
+     "name": "Goprep.gg",
+     "kind": "img",
+     "file": "logos/goprep.svg"
+    }
+   ]
+  }
+ ]
+}
