@@ -594,6 +594,7 @@ Use it when the user sends a finished-looking clip (own cuts, inserts and music 
   - No stroke, no shadow, no emoji, no yellow, no pop: a 3-frame fade and a 10 px rise, then a hard out.
   - Put the text over a dark area (hoodie/shirt, y≈1520). Footage and audio stay untouched (`-map 0:a:0`), with no SFX.
   - Example: `examples/minimal-captions-hear-listen.props.json`.
+  - **"Simpler white caption" on a desk/screen clip (2026-12-19, Preppy vs ChatGPT "Hilton" skit):** use the same white look, placed at y 1640 over the dark keyboard row. The screens and the curtain are too bright for unstroked white text. Read the lines from the phone's on-screen transcript. Its "YOU" lines are the laptop's speech as misheard by the AI, so check unclear words by re-running whisper on a window with several candidate `initial_prompt`s and comparing `avg_logprob`. Also run it once unprompted in `en`, because English phrases like "Keep dreaming" come out garbled in `uz`. Example: `examples/minimal-white-preppy-chatgpt.props.json`.
   - **`minimalLook: 'yellow'`:** the user asked for the captions "a bit bigger like this yellow caption" (the reference's "ANIMATION" title). Use Unbounded 800 (wide, heavy), uppercase, 88 px, `#F5E21B`, with no stroke or shadow. It uses the same 1–2-word cues and fade.
     - `@fontsource/unbounded` is in the template deps.
     - Install fonts *with* save: `npm install --no-save` prunes other extraneous packages. That once dropped architects-daughter, patrick-hand and permanent-marker.
