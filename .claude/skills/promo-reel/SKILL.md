@@ -989,6 +989,7 @@ From the "Sentences and its kinds" notes infographic. Use it when the user wants
 ## 30. Style X: "Agar BU kerak bo'lsa → BUNDAN foydalan" (`NeedUseReel`, `src/NeedUse.tsx`)
 
 Use it for a talking head that repeats "(Agar) bu kerak bo'lsa, bundan foydalan" with a raised finger on one side and a point to the other, then ends on "Hammasi kerak bo'lsa → mana bu". The speech never names the things, so the edit supplies them. First case (2026-12-20, mall take): Lug'at → IELTS Runner, Listening → BBC Podcast, Speaking → Preppy AI, then Hammasi (Listening, Reading, Writing, Speaking chips) → **Goprep.gg**. The final "all of it" always goes to our brand.
+- **User correction: the NEED is a band score, not a skill.** "If you want this" means the score: 5, then 6, then 8. Use `need.score` (big Montserrat 900 number, e.g. "5.0") with a colour that warms to green (5 orange `#FF7A00`, 6 amber `#E0A800`, 8 green `#1DB954`), plus the label "IELTS band". The apps go up in level: 5.0 → Duolingo, 6.0 → IELTS Runner, 8.0 → Preppy AI. "Hammasi kerak bo'lsa?" → Goprep.gg with the four skill chips. The emoji + skill NEED card is only the fallback.
 - A white NEED card (Twemoji + skill, yellow "KERAK BO'LSA" tag) pops on the raised-finger side (`needSide`). It appears as the finger goes up, on the first word.
 - The APP card (logo + name, green "FOYDALAN ✓" tag, green ring) pops on the other side only once the pointing pose has settled, ~0.1 s after.
 - Both cards sit at `cardY` 600 beside the head, clear of the face.

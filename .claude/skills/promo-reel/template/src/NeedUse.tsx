@@ -19,7 +19,8 @@ const CARD = 250;
 
 export type NeedItem = {
   start: number;
-  need: {emoji: string; text: string; at: number};
+  /** NEED card: an emoji, or a big band `score` (e.g. "5.0") in `color`. */
+  need: {emoji?: string; score?: string; color?: string; text: string; at: number};
   app: {file: string; name: string; at: number; radius?: number; scale?: number};
 };
 export type NeedUseProps = {
@@ -94,7 +95,9 @@ export const NeedUseReel: React.FC<NeedUseProps> = (p) => {
         return (
           <React.Fragment key={i}>
             <Card x={needX} y={Y} p={pn} o={o} tag={p.needTag ?? 'KERAK BO‘LSA'} tagColor="#FFD60A" label={it.need.text}>
-              <Img src={src(it.need.emoji)} style={{width: 110, height: 110}} />
+              {it.need.score
+                ? <div style={{fontFamily: FONT, fontWeight: 900, fontSize: 116, lineHeight: 0.9, color: it.need.color ?? '#111', letterSpacing: '-0.03em'}}>{it.need.score}</div>
+                : <Img src={src(it.need.emoji ?? '')} style={{width: 110, height: 110}} />}
             </Card>
             <Card x={appX} y={Y} p={pa} o={o} tag={p.appTag ?? 'FOYDALAN ✓'} tagColor="#34C759" tagText="#fff" label={it.app.name} ring={ring}>
               <Img src={src(it.app.file)} style={{width: L, height: L, objectFit: 'contain', borderRadius: it.app.radius ?? 30}} />

@@ -8,42 +8,45 @@
   {
    "start": 0.0,
    "need": {
-    "emoji": "emoji/1f4da.svg",
-    "text": "Lug‘at",
+    "score": "5.0",
+    "color": "#FF7A00",
+    "text": "IELTS band",
     "at": 0.1
    },
    "app": {
-    "file": "logos/runner_tile.png",
-    "name": "IELTS Runner",
-    "at": 1.45,
-    "radius": 30
+    "file": "logos/duolingo.png",
+    "name": "Duolingo",
+    "at": 1.45
    }
   },
   {
    "start": 2.35,
    "need": {
-    "emoji": "emoji/1f3a7.svg",
-    "text": "Listening",
+    "score": "6.0",
+    "color": "#E0A800",
+    "text": "IELTS band",
     "at": 2.7
    },
    "app": {
-    "file": "logos/bbc_sounds.png",
-    "name": "BBC Podcast",
+    "file": "logos/runner_tile.png",
+    "name": "IELTS Runner",
+    "radius": 30,
     "at": 3.95
    }
   },
   {
    "start": 4.9,
    "need": {
-    "emoji": "emoji/1f5e3.svg",
-    "text": "Speaking",
+    "score": "8.0",
+    "color": "#1DB954",
+    "text": "IELTS band",
     "at": 5.25
    },
    "app": {
     "file": "logos/preppy_angry.png",
     "name": "Preppy AI",
-    "at": 6.75,
-    "radius": 0
+    "radius": 0,
+    "at": 6.75
    }
   }
  ],
