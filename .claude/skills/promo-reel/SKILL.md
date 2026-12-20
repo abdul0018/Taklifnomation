@@ -423,6 +423,7 @@ Examples: `examples/ielts-ladder.props.json` (original icons, music + SFX) and `
   - Give every resource a `caption`.
   - Example: `examples/ielts-table-cork-theme.props.json` (`scale 0.9`, `top 1075`, title "IELTS 8+ resurslar"). SFX: click per row, pop + correct per logo.
 
+- **Seated list take with no gestures** (2026-12-20, mall: "Listening, YouTube. Speaking, Preppy AI. Vocabulary, IELTS Runner. Reading, Goprep.gg."): use the regular mint table (`clean`, `highlight: false`, `enter: 'left'`, `scale 0.91`, `top 1080`) with the rows in spoken order. A resource pops ~0.15 s after its name starts. Whisper hears "Preppy AI" as "RPA" in `uz`, so transcribe in `en` with the lineup as the prompt. When the speaker says IELTS Runner for Vocabulary, use it (the Anki correction applies only when nothing is said). Example: `examples/ielts-table-mall-seated.props.json`.
 - **Band-ladder table** ("IELTS besh — Duolingo, olti — IELTS Liz, yetti — Engnovate, sakkiz — Goprep.gg"): the regular mint table with `skill: "none"` (no icon; the label shifts left), label "IELTS band", and `badge` 5.0 / 6.0 / 7.0 / 8.0.
   - Used for walking takes with no gestures. Whisper hears the numbers as "Besh / Alter / Yeta / Akkas" and IELTS Liz as "Lease".
   - Example: `examples/ielts-table-band-ladder.props.json`.
