@@ -997,6 +997,7 @@ Use it for a talking head that repeats "(Agar) bu kerak bo'lsa, bundan foydalan"
 - Finale: a "Hammasi kerak bo'lsa?" pill, 4 skill chips that pop on both sides, then the chips fly into one big brand card at `brand.y` (where the speaker points down, at the chest) as it pops.
 - Timing: whisper often garbles this take (a mall echo), so window it per phrase. Find the poses with a 10 fps torso strip and skin-centroid x: the finger-up side vs the point side shift the centroid by ~40 px even with a busy background.
 - SFX: pop on each NEED card, pop + correct on each APP card, a click on each new item, whoosh + chip pops on the finale, then whoosh, pop, correct and sparkle on the brand card.
+- **Split-screen "me vs me" dialogue** (2026-12-20): the left panel (x 0–490) says the skill and the right panel answers with the app ("Speaking — Preppy AI, Vocabulary — IELTS Runner, Reading — Goprep.gg, Writing — Goprep.gg"). Use NeedUse with no finale: `needTag: "IELTS"`, `appTag: "FOYDALAN ✓"`, and `cardY: 360` so the cards sit above both hoods instead of on the faces. Take the times from a 50 ms RMS envelope (each spoken word is its own burst), not from whisper, whose windowed timings drift ±0.5 s on short words. Example: `examples/need-use-split-screen.props.json`.
 - Clean (no shadows, thin outlines). Composite colour-exact via `overlayOnly`.
 - Example: `examples/need-use-goprep.props.json`.
 

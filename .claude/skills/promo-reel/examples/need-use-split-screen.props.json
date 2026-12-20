@@ -1,0 +1,65 @@
+{
+ "video": "video.mp4",
+ "overlayOnly": true,
+ "end": 9.404,
+ "needSide": "left",
+ "cardY": 360,
+ "needTag": "IELTS",
+ "appTag": "FOYDALAN ✓",
+ "items": [
+  {
+   "start": 0.0,
+   "need": {
+    "emoji": "emoji/1f5e3.svg",
+    "text": "Speaking",
+    "at": 0.05
+   },
+   "app": {
+    "file": "logos/preppy_angry.png",
+    "name": "Preppy AI",
+    "at": 0.6,
+    "radius": 0
+   }
+  },
+  {
+   "start": 1.95,
+   "need": {
+    "emoji": "emoji/1f4da.svg",
+    "text": "Vocabulary",
+    "at": 2.0
+   },
+   "app": {
+    "file": "logos/runner_tile.png",
+    "name": "IELTS Runner",
+    "at": 3.1,
+    "radius": 30
+   }
+  },
+  {
+   "start": 4.25,
+   "need": {
+    "emoji": "emoji/1f4d6.svg",
+    "text": "Reading",
+    "at": 4.3
+   },
+   "app": {
+    "file": "logos/goprep.svg",
+    "name": "Goprep.gg",
+    "at": 5.5
+   }
+  },
+  {
+   "start": 7.05,
+   "need": {
+    "emoji": "emoji/270d.svg",
+    "text": "Writing",
+    "at": 7.1
+   },
+   "app": {
+    "file": "logos/goprep.svg",
+    "name": "Goprep.gg",
+    "at": 8.15
+   }
+  }
+ ]
+}
