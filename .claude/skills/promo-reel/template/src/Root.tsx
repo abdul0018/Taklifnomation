@@ -18,6 +18,7 @@ import {AppRevealReel, AppRevealProps, appRevealDuration} from './AppReveal';
 import {AestheticListReel, AestheticListProps, aestheticListDuration} from './AestheticList';
 import {BurnedListReel, BurnedListProps, burnedListDuration} from './BurnedListRestyle';
 import {EssentialsReel, EssentialsProps, essentialsDuration} from './EssentialsBoard';
+import {NeedUseReel, NeedUseProps, needUseDuration} from './NeedUse';
 import {VoxQuizReel, VoxQuizProps, voxQuizDuration} from './VoxQuiz';
 import {NotesReel, NotesProps, notesDuration} from './NotesBoard';
 import {CaptionsReel, CaptionsProps, captionsDuration} from './Captions';
@@ -216,6 +217,16 @@ export const RemotionRoot: React.FC = () => (
       durationInFrames={390}
       defaultProps={{clip: '', hook: {title: [], sub: '', subAt: 0, tags: []}, question: {start: 1, label: '', words: [{w: '', at: 1}]}, options: [{start: 2, letter: 'A', words: []}, {start: 4, letter: 'B', words: []}], orWord: {start: 3, text: '', at: 3}, decide: {start: 5, title: '', timerAt: 5, timerEnd: 6, correct: 0, wrongAt: 6, rightAt: 7, rules: []}, cta: {start: 8, line1: '', line2: '', line2At: 8, keyword: '', keywordAt: 9}, end: 10} as VoxQuizProps}
       calculateMetadata={({props}: {props: VoxQuizProps}) => ({durationInFrames: voxQuizDuration(props, FPS)})}
+    />
+    <Composition
+      id="NeedUseReel"
+      component={NeedUseReel}
+      width={1080}
+      height={1920}
+      fps={FPS}
+      durationInFrames={300}
+      defaultProps={{video: '', items: [], end: 10} as NeedUseProps}
+      calculateMetadata={({props}: {props: NeedUseProps}) => ({durationInFrames: needUseDuration(props, FPS)})}
     />
     <Composition
       id="EssentialsReel"

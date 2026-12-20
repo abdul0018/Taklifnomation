@@ -985,3 +985,16 @@ From the "Sentences and its kinds" notes infographic. Use it when the user wants
 - **Render:** the full composition as ProRes HQ, then two-pass x264 at 12M, 1080×1920, 30 fps.
 - **No drop shadows** (crisp borders only). Words never appear all at once.
 - Example: `examples/vox-quiz-do-or-make.props.json`.
+
+## 30. Style X: "Agar BU kerak bo'lsa → BUNDAN foydalan" (`NeedUseReel`, `src/NeedUse.tsx`)
+
+Use it for a talking head that repeats "(Agar) bu kerak bo'lsa, bundan foydalan" with a raised finger on one side and a point to the other, then ends on "Hammasi kerak bo'lsa → mana bu". The speech never names the things, so the edit supplies them. First case (2026-12-20, mall take): Lug'at → IELTS Runner, Listening → BBC Podcast, Speaking → Preppy AI, then Hammasi (Listening, Reading, Writing, Speaking chips) → **Goprep.gg**. The final "all of it" always goes to our brand.
+- A white NEED card (Twemoji + skill, yellow "KERAK BO'LSA" tag) pops on the raised-finger side (`needSide`). It appears as the finger goes up, on the first word.
+- The APP card (logo + name, green "FOYDALAN ✓" tag, green ring) pops on the other side only once the pointing pose has settled, ~0.1 s after.
+- Both cards sit at `cardY` 600 beside the head, clear of the face.
+- Finale: a "Hammasi kerak bo'lsa?" pill, 4 skill chips that pop on both sides, then the chips fly into one big brand card at `brand.y` (where the speaker points down, at the chest) as it pops.
+- Timing: whisper often garbles this take (a mall echo), so window it per phrase. Find the poses with a 10 fps torso strip and skin-centroid x: the finger-up side vs the point side shift the centroid by ~40 px even with a busy background.
+- SFX: pop on each NEED card, pop + correct on each APP card, a click on each new item, whoosh + chip pops on the finale, then whoosh, pop, correct and sparkle on the brand card.
+- Clean (no shadows, thin outlines). Composite colour-exact via `overlayOnly`.
+- Example: `examples/need-use-goprep.props.json`.
+

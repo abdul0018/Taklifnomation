@@ -1,0 +1,79 @@
+{
+ "video": "video.mp4",
+ "overlayOnly": true,
+ "end": 10.467,
+ "needSide": "left",
+ "cardY": 600,
+ "items": [
+  {
+   "start": 0.0,
+   "need": {
+    "emoji": "emoji/1f4da.svg",
+    "text": "Lug‘at",
+    "at": 0.1
+   },
+   "app": {
+    "file": "logos/runner_tile.png",
+    "name": "IELTS Runner",
+    "at": 1.45,
+    "radius": 30
+   }
+  },
+  {
+   "start": 2.35,
+   "need": {
+    "emoji": "emoji/1f3a7.svg",
+    "text": "Listening",
+    "at": 2.7
+   },
+   "app": {
+    "file": "logos/bbc_sounds.png",
+    "name": "BBC Podcast",
+    "at": 3.95
+   }
+  },
+  {
+   "start": 4.9,
+   "need": {
+    "emoji": "emoji/1f5e3.svg",
+    "text": "Speaking",
+    "at": 5.25
+   },
+   "app": {
+    "file": "logos/preppy_angry.png",
+    "name": "Preppy AI",
+    "at": 6.75,
+    "radius": 0
+   }
+  }
+ ],
+ "finale": {
+  "start": 7.6,
+  "title": "Hammasi kerak bo‘lsa?",
+  "chipsAt": 7.9,
+  "chips": [
+   {
+    "emoji": "emoji/1f3a7.svg",
+    "text": "Listening"
+   },
+   {
+    "emoji": "emoji/1f4d6.svg",
+    "text": "Reading"
+   },
+   {
+    "emoji": "emoji/270d.svg",
+    "text": "Writing"
+   },
+   {
+    "emoji": "emoji/1f5e3.svg",
+    "text": "Speaking"
+   }
+  ],
+  "brand": {
+   "file": "logos/goprep.svg",
+   "name": "Goprep.gg",
+   "at": 9.35,
+   "y": 1020
+  }
+ }
+}
