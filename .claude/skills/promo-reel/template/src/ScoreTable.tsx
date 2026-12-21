@@ -112,6 +112,8 @@ export type Row = {skill: string; label: string; badge?: string; at: number; res
  */
 export type ScoreTableProps = {video: string; rows: Row[]; top?: number; voice?: string; voiceVolume?: number; music?: string; musicVolume?: number; sfx?: boolean; end: number;
   clean?: boolean; overlayOnly?: boolean; highlight?: boolean; enter?: 'up' | 'left'; scale?: number;
+  /** mint theme: seconds before the rows build in (e.g. hold the table until the speaker is on screen). */
+  appear?: number;
   /** theme 'board': one dark scoreboard panel (leaf corners: big radius top-left/bottom-right, small on the others), Oswald caps,
    *  yellow row numbers, white logo slots; rows wipe in one by one and the named row gets a yellow bar + yellow label. title: header text. */
   theme?: 'mint' | 'board' | 'notebook' | 'cork'; title?: string; titleAccent?: string;
@@ -127,7 +129,7 @@ const ease = Easing.bezier(0.16, 1, 0.3, 1);
 const W = 880; const H = 116; const GAP = 14;
 const C1 = 470; const C2 = 150; const C3 = W - C1 - C2 - 2 * 10;
 
-let CLEAN = false; let HIGHLIGHT = true; let ENTER: 'up' | 'left' = 'up';
+let CLEAN = false; let HIGHLIGHT = true; let ENTER: 'up' | 'left' = 'up'; let APPEAR = 0;
 
 const Cell: React.FC<{w: number; children?: React.ReactNode; glow?: number; style?: React.CSSProperties}> = ({w, children, glow = 0, style}) => (
   <div style={{width: w, height: H, borderRadius: 22, background: MINT, display: 'flex', alignItems: 'center', boxSizing: 'border-box',
@@ -141,7 +143,9 @@ const Cell: React.FC<{w: number; children?: React.ReactNode; glow?: number; styl
 const RowView: React.FC<{row: Row; i: number; next?: Row}> = ({row, i, next}) => {
   const {f, fps, s} = useT();
   // build-in: rows slide up and fade one after another at the very start
-  const inP = ENTER === 'left' ? spring({frame: f - i * 3, fps, config: {damping: 14, stiffness: 150}}) : spring({frame: f - i * 4, fps, config: {damping: 16, stiffness: 170}});
+  const f0 = f - s(APPEAR);
+  if (f0 < 0) return null;
+  const inP = ENTER === 'left' ? spring({frame: f0 - i * 3, fps, config: {damping: 14, stiffness: 150}}) : spring({frame: f0 - i * 4, fps, config: {damping: 16, stiffness: 170}});
   // active while this skill is being talked about
   const a = s(row.at); const until = next ? s(next.at) : 100000;
   const act = HIGHLIGHT && f >= a && f < until ? interpolate(f - a, [0, 7], [0, 1], {...clamp, easing: ease}) * interpolate(f, [until - 5, until], [1, 0], clamp) : 0;
@@ -458,7 +462,7 @@ const NoteBoard: React.FC<{rows: Row[]; title?: string; subtitle?: string; badge
 
 export const ScoreTableReel: React.FC<ScoreTableProps> = (p) => {
   const {s} = useT();
-  CLEAN = !!p.clean; HIGHLIGHT = p.highlight ?? true; ENTER = p.enter ?? 'up';
+  CLEAN = !!p.clean; HIGHLIGHT = p.highlight ?? true; ENTER = p.enter ?? 'up'; APPEAR = p.appear ?? 0;
   const sfx: {f: number; file: string; vol: number}[] = [];
   if (p.sfx) {
     p.rows.forEach((r, i) => { sfx.push({f: i * 4, file: 'pop', vol: 0.12}); sfx.push({f: s(r.resource.at), file: 'pop', vol: 0.35}); });
