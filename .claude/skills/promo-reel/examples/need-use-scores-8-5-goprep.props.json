@@ -1,0 +1,65 @@
+{
+ "video": "video.mp4",
+ "overlayOnly": true,
+ "end": 11.033,
+ "needSide": "left",
+ "cardY": 600,
+ "items": [
+  {
+   "start": 0.0,
+   "need": {
+    "score": "5.0",
+    "color": "#FF7A00",
+    "text": "IELTS band",
+    "at": 0.1
+   },
+   "app": {
+    "file": "logos/duolingo.png",
+    "name": "Duolingo",
+    "at": 1.45
+   }
+  },
+  {
+   "start": 2.25,
+   "need": {
+    "score": "6.0",
+    "color": "#E0A800",
+    "text": "IELTS band",
+    "at": 2.45
+   },
+   "app": {
+    "file": "logos/runner_tile.png",
+    "name": "IELTS Runner",
+    "at": 3.85,
+    "radius": 30
+   }
+  },
+  {
+   "start": 4.95,
+   "need": {
+    "score": "8.0",
+    "color": "#1DB954",
+    "text": "IELTS band",
+    "at": 5.05
+   },
+   "app": {
+    "file": "logos/preppy_angry.png",
+    "name": "Preppy AI",
+    "at": 6.45,
+    "radius": 0
+   }
+  }
+ ],
+ "finale": {
+  "start": 7.3,
+  "title": "IELTS 8.5 kerak bo‘lsa?",
+  "chipsAt": 7.6,
+  "chips": [],
+  "brand": {
+   "file": "logos/goprep.svg",
+   "name": "Goprep.gg",
+   "at": 9.3,
+   "y": 1020
+  }
+ }
+}
