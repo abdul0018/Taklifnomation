@@ -38,7 +38,10 @@ export type NeedUseProps = {
     title: string;
     chips: {emoji: string; text: string}[];
     chipsAt: number;
-    brand: {file: string; name: string; url?: string; at: number; y?: number};
+    brand?: {file: string; name: string; url?: string; at: number; y?: number};
+    /** "obuna bo'l" ending: a red subscribe button (bell) pops at `at`, a finger taps it at `tapAt`
+     *  and it turns grey with `doneText`. Chips fly into it. Use instead of `brand`. */
+    cta?: {text: string; doneText?: string; at: number; tapAt?: number; y?: number};
   };
 };
 
@@ -107,10 +110,11 @@ export const NeedUseReel: React.FC<NeedUseProps> = (p) => {
       })}
       {fin && f >= s(fin.start) && (() => {
         const tp = pop(f, s(fin.start), fps);
-        const bp = pop(f, s(fin.brand.at), fps);
-        const fly = interpolate(f, [s(fin.brand.at) - 6, s(fin.brand.at) + 4], [0, 1], {...clamp, easing: Easing.in(Easing.quad)});
-        const BY = fin.brand.y ?? 1080;
-        const ring = interpolate(f, [s(fin.brand.at), s(fin.brand.at) + 16], [0, 1], clamp);
+        const endAt = fin.cta ? fin.cta.at : fin.brand ? fin.brand.at : p.end + 1;
+        const bp = fin.brand ? pop(f, s(fin.brand.at), fps) : 0;
+        const fly = interpolate(f, [s(endAt) - 6, s(endAt) + 4], [0, 1], {...clamp, easing: Easing.in(Easing.quad)});
+        const BY = fin.cta ? fin.cta.y ?? 1080 : fin.brand?.y ?? 1080;
+        const ring = interpolate(f, [s(endAt), s(endAt) + 16], [0, 1], clamp);
         const slots = [[LX, Y + 40], [LX, Y + 230], [RX, Y + 40], [RX, Y + 230]];
         return (
           <>
@@ -134,15 +138,44 @@ export const NeedUseReel: React.FC<NeedUseProps> = (p) => {
                 </div>
               );
             })}
-            {bp > 0.001 && (
+            {fin.cta && f >= s(fin.cta.at) && (() => {
+              const c = fin.cta!;
+              const cp = pop(f, s(c.at), fps);
+              const tapF = s(c.tapAt ?? c.at + 0.6);
+              const hand = interpolate(f, [tapF - 10, tapF - 1], [0, 1], {...clamp, easing: Easing.out(Easing.cubic)});
+              const press = interpolate(f, [tapF - 1, tapF + 1, tapF + 5], [0, 1, 0], clamp);
+              const done = f >= tapF;
+              const tr = interpolate(f, [tapF, tapF + 16], [0, 1], clamp);
+              const bell = done ? Math.sin((f - tapF) * 1.3) * 18 * Math.max(0, 1 - (f - tapF) / 24) : 0;
+              return (
+                <div style={{position: 'absolute', left: 0, right: 0, top: BY, display: 'flex', justifyContent: 'center',
+                  opacity: Math.min(1, cp * 1.6), transform: `scale(${(0.5 + 0.5 * cp) * (1 - 0.06 * press)})`}}>
+                  <div style={{position: 'relative'}}>
+                    {ring > 0 && ring < 1 && <div style={{position: 'absolute', inset: -10 - 46 * ring, borderRadius: 70, border: `${8 * (1 - ring)}px solid #FF2D2D`, opacity: 1 - ring}} />}
+                    {done && tr < 1 && <div style={{position: 'absolute', inset: -10 - 46 * tr, borderRadius: 70, border: `${8 * (1 - tr)}px solid #fff`, opacity: 1 - tr}} />}
+                    <div style={{display: 'flex', alignItems: 'center', gap: 18, borderRadius: 60, padding: '26px 50px',
+                      background: done ? '#EDEDED' : '#FF1E1E', boxShadow: done ? 'inset 0 0 0 3px rgba(0,0,0,.14)' : 'none',
+                      fontFamily: FONT, fontWeight: 900, fontSize: 62, letterSpacing: '0.01em', color: done ? '#222' : '#fff', whiteSpace: 'nowrap'}}>
+                      <Img src={src('emoji/1f514.svg')} style={{width: 70, height: 70, transform: `rotate(${bell}deg)`, transformOrigin: '50% 10%'}} />
+                      {done ? c.doneText ?? 'OBUNA BO‘LINDI ✓' : c.text}
+                    </div>
+                    {hand > 0.001 && f < tapF + 18 && (
+                      <Img src={src('emoji/1f446.svg')} style={{position: 'absolute', width: 120, height: 120, right: 30,
+                        top: 70 + (1 - hand) * 160 + press * 12, opacity: Math.min(1, hand * 2) * interpolate(f, [tapF + 10, tapF + 18], [1, 0], clamp)}} />
+                    )}
+                  </div>
+                </div>
+              );
+            })()}
+            {fin.brand && bp > 0.001 && (
               <div style={{position: 'absolute', left: 0, right: 0, top: BY, display: 'flex', flexDirection: 'column', alignItems: 'center',
                 opacity: Math.min(1, bp * 1.6), transform: `scale(${0.5 + 0.5 * bp})`, transformOrigin: '50% 50%'}}>
                 <div style={{position: 'relative'}}>
                   {ring > 0 && ring < 1 && <div style={{position: 'absolute', inset: -12 - 60 * ring, borderRadius: 50 + 40 * ring, border: `${8 * (1 - ring)}px solid #34C759`, opacity: 1 - ring}} />}
                   <div style={{width: 300, height: 300, borderRadius: 44, background: '#fff', boxShadow: 'inset 0 0 0 3px #34C759',
                     display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: 10}}>
-                    <Img src={src(fin.brand.file)} style={{width: 190, height: 190, objectFit: 'contain'}} />
-                    <div style={{fontFamily: FONT, fontWeight: 900, fontSize: 36, color: '#111'}}>{fin.brand.name}</div>
+                    <Img src={src(fin.brand!.file)} style={{width: 190, height: 190, objectFit: 'contain'}} />
+                    <div style={{fontFamily: FONT, fontWeight: 900, fontSize: 36, color: '#111'}}>{fin.brand!.name}</div>
                   </div>
                 </div>
               </div>
